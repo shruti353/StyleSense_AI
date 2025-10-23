@@ -1,0 +1,2 @@
+# StyleSense AI: Multi-Modal Fashion Recommendation Engine
+AI-powered fashion recommendation engine that analyzes body type, measurements, and style preferences to suggest perfect outfits. Features virtual try-on, multi-modal matching, and personalized styling advice using computer vision and deep learning.
