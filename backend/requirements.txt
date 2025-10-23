@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pillow
+numpy
+pandas
+scikit-learn
+torch
+torchvision
+faiss-cpu # or faiss-gpu depending on your environment
+python-multipart
+aiofiles
+opencv-python
+tqdm
+python-jose[cryptography] # optional auth
